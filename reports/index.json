@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261130-185031-mlsj",
+      "title": "Flowsn",
+      "commanders": [
+        "Flowsn"
+      ],
+      "guild": {
+        "id": "E377E769-5DBB-46EC-8DF5-07253C9A46DB",
+        "name": "Death By Tea",
+        "tag": "CUP"
+      },
+      "dateStart": "2026-11-30T18:50:31.000Z",
+      "dateEnd": "2026-11-30T20:29:07.456Z",
+      "dateLabel": "30/11/2026 18:50:31 - 30/11/2026 20:29:07",
+      "url": "https://admiral-bellion.github.io/wvw-cup/?report=20261130-185031-mlsj",
+      "publishedBy": "admiral-bellion",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 18,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 16,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 13,
+        "avgEnemySize": 35
+      }
+    },
+    {
       "id": "20261126-185139-ygjo",
       "title": "Flowsn",
       "commanders": [
